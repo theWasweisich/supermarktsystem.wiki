@@ -1,3 +1,8 @@
 # Menü
 
-- [First Page](Kassen-Programm-First-Page)
+<details>
+
+<summary>[First Page](Kassen-Programm-First-Page)</summary>
+
+
+</details>
