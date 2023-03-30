@@ -1,10 +1,3 @@
 # Menü
 
-## <details>
-
-<summary>
-[[Kassen-Programm-First-Page]]
-</summary>
-
-
-</details>
+## <details><summary>[[Kassen-Programm-First-Page]]</summary></details>
