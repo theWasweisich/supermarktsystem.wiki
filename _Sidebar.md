@@ -2,7 +2,9 @@
 
 <details>
 
-<summary>[First Page](Kassen-Programm-First-Page)</summary>
+<summary>
+[First Page](Kassen-Programm-First-Page)
+</summary>
 
 
 </details>
