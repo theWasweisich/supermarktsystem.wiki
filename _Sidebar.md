@@ -1,6 +1,6 @@
 # Menü
 
-<details>
+## <details>
 
 <summary>
 [[Kassen-Programm-First-Page]]
